@@ -1,0 +1,18 @@
+{
+    "id": 663562,
+    "name": "Purchase",
+    "alias": "purchase",
+    "author": "RazinSoft",
+    "author_url": "https://razinsoft.com",
+    "display_name": "Universal Purchase Extension",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Purchase\\App\\Providers\\PurchaseServiceProvider"
+    ],
+    "version": "1.0.0",
+    "image": "assets/modules/purchase.jpg",
+    "is_verified": true,
+    "license_key": ""
+}
